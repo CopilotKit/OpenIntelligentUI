@@ -22,11 +22,11 @@
   "author": "CopilotKit",
   "license": "MIT",
   "dependencies": {
-    "@hono/node-server": "^1",
-    "@modelcontextprotocol/sdk": "^1.25.3",
+    "@hono/node-server": "^1.19.19",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "@repo/design-system": "workspace:*",
-    "hono": "^4",
-    "zod": "^3.23"
+    "hono": "^4.13.24",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
     "@types/node": "^20",
