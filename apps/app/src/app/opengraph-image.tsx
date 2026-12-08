@@ -41,8 +41,8 @@ export default async function OpenGraphImage() {
             by{" "}
             <img
               src={`data:image/svg+xml;base64,${logo.toString("base64")}`}
-              width="160"
-              height="36"
+              width={160}
+              height={36}
               alt="CopilotKit"
             />
           </span>
