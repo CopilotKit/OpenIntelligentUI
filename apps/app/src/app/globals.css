@@ -76,7 +76,7 @@
   --text-secondary: #6b7280;
   --text-tertiary:  #9ca3af;
 
-  --border-default: #e5e7eb;
+  --border-default: var(--color-border);
   --border-hover:   #d1d5db;
   --border-subtle:  #f0f0f0;
   --border-light:   #f3f4f6;
@@ -142,7 +142,6 @@
   --text-secondary: #9ca3af;
   --text-tertiary:  #6b7280;
 
-  --border-default: rgba(255, 255, 255, 0.08);
   --border-hover:   rgba(255, 255, 255, 0.14);
   --border-subtle:  rgba(255, 255, 255, 0.06);
   --border-light:   rgba(255, 255, 255, 0.05);
