@@ -22,15 +22,7 @@ Clone the project, connect your model and visualization router, and adapt the in
 
 ---
 
-<div align="center">
-
-<table><tr><td>
-
-https://github.com/user-attachments/assets/eb1666c1-e177-410b-96eb-9eb5c5534d95
-
-</td></tr></table>
-
-</div>
+[Download the launch film (MP4)](docs/media/launch-film.mp4?raw=true)
 
 _The 54-second launch film: ask, explore a 3D explanation, compare options, use a calculator, and follow a coastal itinerary. These are rendered launch scenes; the app runs the agent for each request._
 
@@ -52,15 +44,7 @@ From the launch film: explanations, comparisons, working tools, and maps in one 
 
 Rotate an airplane with labeled pitch, roll, and yaw axes. Change the angles, play a smooth demonstration, or reset the view.
 
-<div align="center">
-
-<table><tr><td>
-
-https://github.com/user-attachments/assets/d0f96662-c8c0-4b25-8c0a-c26b032eb463
-
-</td></tr></table>
-
-</div>
+[Download the 3D plane demo (MP4)](docs/media/3d-plane.mp4?raw=true)
 
 _3D plane · 4 seconds._
 
@@ -68,15 +52,7 @@ _3D plane · 4 seconds._
 
 Compare exact values in a table, then ask a follow-up to visualize the differences. Jev selects A2UI for basic tables and Open Generative UI for charts and more complex visuals.
 
-<div align="center">
-
-<table><tr><td>
-
-https://github.com/user-attachments/assets/36c67a73-ddcf-4d64-b76a-ff659c988836
-
-</td></tr></table>
-
-</div>
+[Download the tables and charts demo (MP4)](docs/media/tables-and-charts.mp4?raw=true)
 
 _Tables and charts · 8 seconds. Plan names and prices are illustrative._
 
@@ -84,15 +60,7 @@ _Tables and charts · 8 seconds. Plan names and prices are illustrative._
 
 Split a bill with controls for the total, tip, and group size. Calculations update as you change the inputs.
 
-<div align="center">
-
-<table><tr><td>
-
-https://github.com/user-attachments/assets/a878a71c-2189-4313-848d-49216b52ce5b
-
-</td></tr></table>
-
-</div>
+[Download the bill splitter demo (MP4)](docs/media/bill-splitter.mp4?raw=true)
 
 _Bill splitter · 5 seconds._
 
@@ -100,15 +68,7 @@ _Bill splitter · 5 seconds._
 
 Explore a coastal itinerary with numbered pins and destination photos. The app uses live USGS tiles, credits its photos, and lets you pause, replay, or select a stop. Connections illustrate the itinerary; they are not verified driving directions.
 
-<div align="center">
-
-<table><tr><td>
-
-https://github.com/user-attachments/assets/2dd65441-e0e7-4813-891f-9bd476e873d6
-
-</td></tr></table>
-
-</div>
+[Download the coastal map demo (MP4)](docs/media/coastal-map.mp4?raw=true)
 
 _Coastal map · 4 seconds._
 
@@ -117,12 +77,12 @@ _Coastal map · 4 seconds._
 
 | 3D explanations | Tables → charts |
 | --- | --- |
-| ![3D airplane with pitch, roll, and yaw controls](https://github.com/user-attachments/assets/b74a1551-a096-4c12-84e8-af79949a2df6) | ![A plan comparison becomes a cost-per-seat chart](https://github.com/user-attachments/assets/6a25cc1d-d401-4914-b4f8-6488f3b17005) |
+| ![3D airplane with pitch, roll, and yaw controls](docs/media/3d-plane.jpg) | ![A plan comparison becomes a cost-per-seat chart](docs/media/tables-and-charts.jpg) |
 | Explore aircraft rotation with labeled axes and sliders. | Compare exact values, then visualize them with a follow-up. |
 
 | Interactive tools | Maps |
 | --- | --- |
-| ![Bill splitter recalculating the share per person](https://github.com/user-attachments/assets/dea3c40b-025c-4d50-8fef-b14c50e3ca62) | ![California coastal itinerary with numbered map pins and photo cards](https://github.com/user-attachments/assets/098d4aad-95a9-4229-aae6-2de38f1eaa69) |
+| ![Bill splitter recalculating the share per person](docs/media/bill-splitter.jpg) | ![California coastal itinerary with numbered map pins and photo cards](docs/media/coastal-map.jpg) |
 | Change the group size and tip; the calculation updates. | Follow a coastal itinerary with map pins and destination photos. |
 
 </details>
